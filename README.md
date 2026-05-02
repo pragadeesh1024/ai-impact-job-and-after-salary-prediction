@@ -41,7 +41,7 @@ transformed. This model predicts:
 
 | Metric | Score |
 |---|---|
-| R² Score | 87.44 |
+| R² Score | 0.8744 |
 
 
 ---

@@ -1,4 +1,4 @@
-# ai-impact-job-and-after-salary-prediction
+
 # 🤖 AI Impact on Jobs & Salary Prediction
 
 A Machine Learning project that predicts *post-AI salary* based on 
